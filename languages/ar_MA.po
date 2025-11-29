@@ -1,0 +1,3011 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Xmax v1.0.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: \n"
+"PO-Revision-Date: 2014-10-14 09:25:04+0000\n"
+"Last-Translator: admin <kiem.dinh@kopasoft.com>\n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=6; plural=n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 ? 4 : 5;\n"
+"X-Generator: CSL v1.x\n"
+"X-Poedit-Language: Arabic\n"
+"X-Poedit-Country: MOROCCO\n"
+"X-Poedit-SourceCharset: utf-8\n"
+"X-Poedit-KeywordsList: __;_e;__ngettext:1,2;_n:1,2;__ngettext_noop:1,2;_n_noop:1,2;_c,_nc:4c,1,2;_x:1,2c;_ex:1,2c;_nx:4c,1,2;_nx_noop:4c,1,2;\n"
+"X-Poedit-Basepath: ../\n"
+"X-Poedit-Bookmarks: \n"
+"X-Poedit-SearchPath-0: .\n"
+"X-Textdomain-Support: yes"
+
+#: comments.php:3
+#@ xmax-1.0.0
+msgid "Please do not load this page directly. Thanks!"
+msgstr ""
+
+#: comments.php:31
+#@ xmax-1.0.0
+msgid "<span>&laquo;</span> Previous"
+msgstr ""
+
+#: comments.php:32
+#@ xmax-1.0.0
+msgid "Next <span>&raquo;</span>"
+msgstr ""
+
+#: comments.php:38
+#@ xmax-1.0.0
+msgid "Comments are closed."
+msgstr ""
+
+#: comments.php:64
+#@ xmax-1.0.0
+msgid "Your name (*)"
+msgstr ""
+
+#: comments.php:68
+#@ xmax-1.0.0
+msgid "Your email (*)"
+msgstr ""
+
+#: comments.php:72
+#@ xmax-1.0.0
+msgid "Your website"
+msgstr ""
+
+#: comments.php:81
+#@ xmax-1.0.0
+msgid "Your comment (*)"
+msgstr ""
+
+#: comments.php:90
+#, php-format
+#@ xmax-1.0.0
+msgid "You must be <a href=\"%s\">logged in</a> to post a comment."
+msgstr ""
+
+#: comments.php:91
+#, php-format
+#@ xmax-1.0.0
+msgid "Logged in as <a href=\"%1$s\">%2$s</a>. <a href=\"%3$s\" title=\"Log out of this account\">Log out?</a>"
+msgstr ""
+
+#: comments.php:96
+#@ xmax-1.0.0
+msgid "Leave a Reply"
+msgstr ""
+
+#: comments.php:97
+#, php-format
+#@ xmax-1.0.0
+msgid "Leave a Reply to %s"
+msgstr ""
+
+#: comments.php:98
+#@ xmax-1.0.0
+msgid "X"
+msgstr ""
+
+#: comments.php:99
+#@ xmax-1.0.0
+msgid "Post Comment"
+msgstr ""
+
+#: comments.php:176
+#: library/classes/posttype.class.php:338
+#: library/classes/posttype.class.php:424
+#@ xmax-1.0.0
+msgid "Edit"
+msgstr ""
+
+#: header.php:29
+#@ xmax-1.0.0
+msgid "Menu"
+msgstr ""
+
+#: layouts/blog-page-1.php:107
+#: layouts/single-post-1.php:48
+#: layouts/single-post-1.php:127
+#: layouts/single-post-1.php:137
+#: layouts/single-post-2.php:60
+#: layouts/single-post-2.php:139
+#: layouts/single-post-2.php:149
+#: library/frontend.php:477
+#: library/widgets/posts-gallery-grid.php:125
+#: library/widgets/posts-gallery-list.php:109
+#: library/widgets/posts-list-square-thumb.php:59
+#: library/widgets/posts-tabs-by-group_small_thumb.php:230
+#: library/widgets/posts-video-grid.php:139
+#: library/widgets/posts-video-playlist.php:73
+#@ xmax-1.0.0
+msgid "Posted:"
+msgstr ""
+
+#: layouts/blog-page-1.php:111
+#: layouts/single-post-1.php:56
+#: layouts/single-post-2.php:68
+#: library/widgets/posts-gallery-grid.php:131
+#: library/widgets/posts-gallery-list.php:113
+#: library/widgets/posts-tabs-by-group_small_thumb.php:236
+#: library/widgets/posts-video-grid.php:145
+#: library/widgets/posts-video-playlist.php:79
+#@ xmax-1.0.0
+msgid "No Comment"
+msgstr ""
+
+#: layouts/blog-page-1.php:111
+#: layouts/single-post-1.php:56
+#: layouts/single-post-2.php:68
+#: library/widgets/posts-gallery-grid.php:131
+#: library/widgets/posts-gallery-list.php:113
+#: library/widgets/posts-tabs-by-group_small_thumb.php:236
+#: library/widgets/posts-video-grid.php:145
+#: library/widgets/posts-video-playlist.php:79
+#@ xmax-1.0.0
+msgid "1 Comment"
+msgstr ""
+
+#: layouts/blog-page-1.php:111
+#: layouts/single-post-1.php:56
+#: layouts/single-post-2.php:68
+#: library/widgets/posts-gallery-grid.php:131
+#: library/widgets/posts-gallery-list.php:113
+#: library/widgets/posts-tabs-by-group_small_thumb.php:236
+#: library/widgets/posts-video-grid.php:145
+#: library/widgets/posts-video-playlist.php:79
+#@ xmax-1.0.0
+msgid "% Comments"
+msgstr ""
+
+#: layouts/blog-page-1.php:111
+#: layouts/single-post-1.php:56
+#: layouts/single-post-2.php:68
+#: library/classes/util.class.php:487
+#: library/widgets/posts-gallery-grid.php:131
+#: library/widgets/posts-gallery-list.php:113
+#: library/widgets/posts-tabs-by-group_small_thumb.php:236
+#: library/widgets/posts-video-grid.php:145
+#: library/widgets/posts-video-playlist.php:79
+#@ xmax-1.0.0
+msgid "0 Comment"
+msgstr ""
+
+#: layouts/blog-page-1.php:115
+#: layouts/single-post-1.php:52
+#: layouts/single-post-2.php:64
+#: library/widgets/posts-gallery-list.php:117
+#@ xmax-1.0.0
+msgid "in:"
+msgstr ""
+
+#: layouts/blog-page-1.php:156
+#: layouts/single-post-1.php:156
+#: layouts/single-post-2.php:162
+#: layouts/static-page-1.php:45
+#: layouts/static-page-2.php:58
+#@ xmax-1.0.0
+msgid "Nothing Found..."
+msgstr ""
+
+#: layouts/contact-page.php:56
+#@ xmax-1.0.0
+msgid "Your name"
+msgstr ""
+
+#: layouts/contact-page.php:61
+#@ xmax-1.0.0
+msgid "Email"
+msgstr ""
+
+#: layouts/contact-page.php:66
+#@ xmax-1.0.0
+msgid "Website"
+msgstr ""
+
+#: layouts/contact-page.php:75
+#@ xmax-1.0.0
+msgid "Message"
+msgstr ""
+
+#: layouts/contact-page.php:87
+#@ xmax-1.0.0
+msgid "Send message"
+msgstr ""
+
+#: layouts/error-404.php:17
+#@ xmax-1.0.0
+msgid "404"
+msgstr ""
+
+#: layouts/error-404.php:20
+#@ xmax-1.0.0
+msgid "Page not found..."
+msgstr ""
+
+#: layouts/error-404.php:21
+#@ xmax-1.0.0
+msgid "We're sorry, but we can't find the page you were looking for. It's probably some thing we've done wrong but now we know about it we'll try to fix it. In the meantime, try one of this options:"
+msgstr ""
+
+#: layouts/error-404.php:23
+#@ xmax-1.0.0
+msgid "Go back to previous page"
+msgstr ""
+
+#: layouts/error-404.php:24
+#@ xmax-1.0.0
+msgid "Go to homepage"
+msgstr ""
+
+#: layouts/single-post-1.php:90
+#: layouts/single-post-2.php:102
+#: layouts/static-page-1.php:30
+#: layouts/static-page-2.php:43
+#@ xmax-1.0.0
+msgid "Parts"
+msgstr ""
+
+#: library/addon/api/class-tgm-plugin-activation.php:196
+#@ tgmpa
+msgid "Install Required Plugins"
+msgstr ""
+
+#: library/addon/api/class-tgm-plugin-activation.php:197
+#@ tgmpa
+msgid "Install Plugins"
+msgstr ""
+
+#: library/addon/api/class-tgm-plugin-activation.php:198
+#, php-format
+#@ tgmpa
+msgid "Installing Plugin: %s"
+msgstr ""
+
+#: library/addon/api/class-tgm-plugin-activation.php:199
+#@ tgmpa
+msgid "Something went wrong."
+msgstr ""
+
+#: library/addon/api/class-tgm-plugin-activation.php:200
+#, php-format
+#@ xmax-1.0.0
+msgid "This theme requires the following plugin: %1$s."
+msgid_plural "This theme requires the following plugins: %1$s."
+msgstr[0] ""
+msgstr[1] ""
+msgstr[2] ""
+msgstr[3] ""
+msgstr[4] ""
+msgstr[5] ""
+
+#: library/addon/api/class-tgm-plugin-activation.php:201
+#, php-format
+#@ xmax-1.0.0
+msgid "This theme recommends the following plugin: %1$s."
+msgid_plural "This theme recommends the following plugins: %1$s."
+msgstr[0] ""
+msgstr[1] ""
+msgstr[2] ""
+msgstr[3] ""
+msgstr[4] ""
+msgstr[5] ""
+
+#: library/addon/api/class-tgm-plugin-activation.php:202
+#, php-format
+#@ xmax-1.0.0
+msgid "Sorry, but you do not have the correct permissions to install the %s plugin. Contact the administrator of this site for help on getting the plugin installed."
+msgid_plural "Sorry, but you do not have the correct permissions to install the %s plugins. Contact the administrator of this site for help on getting the plugins installed."
+msgstr[0] ""
+msgstr[1] ""
+msgstr[2] ""
+msgstr[3] ""
+msgstr[4] ""
+msgstr[5] ""
+
+#: library/addon/api/class-tgm-plugin-activation.php:203
+#, php-format
+#@ xmax-1.0.0
+msgid "The following required plugin is currently inactive: %1$s."
+msgid_plural "The following required plugins are currently inactive: %1$s."
+msgstr[0] ""
+msgstr[1] ""
+msgstr[2] ""
+msgstr[3] ""
+msgstr[4] ""
+msgstr[5] ""
+
+#: library/addon/api/class-tgm-plugin-activation.php:204
+#, php-format
+#@ xmax-1.0.0
+msgid "The following recommended plugin is currently inactive: %1$s."
+msgid_plural "The following recommended plugins are currently inactive: %1$s."
+msgstr[0] ""
+msgstr[1] ""
+msgstr[2] ""
+msgstr[3] ""
+msgstr[4] ""
+msgstr[5] ""
+
+#: library/addon/api/class-tgm-plugin-activation.php:205
+#, php-format
+#@ xmax-1.0.0
+msgid "Sorry, but you do not have the correct permissions to activate the %s plugin. Contact the administrator of this site for help on getting the plugin activated."
+msgid_plural "Sorry, but you do not have the correct permissions to activate the %s plugins. Contact the administrator of this site for help on getting the plugins activated."
+msgstr[0] ""
+msgstr[1] ""
+msgstr[2] ""
+msgstr[3] ""
+msgstr[4] ""
+msgstr[5] ""
+
+#: library/addon/api/class-tgm-plugin-activation.php:206
+#, php-format
+#@ xmax-1.0.0
+msgid "The following plugin needs to be updated to its latest version to ensure maximum compatibility with this theme: %1$s."
+msgid_plural "The following plugins need to be updated to their latest version to ensure maximum compatibility with this theme: %1$s."
+msgstr[0] ""
+msgstr[1] ""
+msgstr[2] ""
+msgstr[3] ""
+msgstr[4] ""
+msgstr[5] ""
+
+#: library/addon/api/class-tgm-plugin-activation.php:207
+#, php-format
+#@ xmax-1.0.0
+msgid "Sorry, but you do not have the correct permissions to update the %s plugin. Contact the administrator of this site for help on getting the plugin updated."
+msgid_plural "Sorry, but you do not have the correct permissions to update the %s plugins. Contact the administrator of this site for help on getting the plugins updated."
+msgstr[0] ""
+msgstr[1] ""
+msgstr[2] ""
+msgstr[3] ""
+msgstr[4] ""
+msgstr[5] ""
+
+#: library/addon/api/class-tgm-plugin-activation.php:208
+#@ xmax-1.0.0
+msgid "Begin installing plugin"
+msgid_plural "Begin installing plugins"
+msgstr[0] ""
+msgstr[1] ""
+msgstr[2] ""
+msgstr[3] ""
+msgstr[4] ""
+msgstr[5] ""
+
+#: library/addon/api/class-tgm-plugin-activation.php:209
+#@ xmax-1.0.0
+msgid "Begin activating plugin"
+msgid_plural "Begin activating plugins"
+msgstr[0] ""
+msgstr[1] ""
+msgstr[2] ""
+msgstr[3] ""
+msgstr[4] ""
+msgstr[5] ""
+
+#: library/addon/api/class-tgm-plugin-activation.php:210
+#@ tgmpa
+msgid "Return to Required Plugins Installer"
+msgstr ""
+
+#: library/addon/api/class-tgm-plugin-activation.php:211
+#@ tgmpa
+msgid "Return to the dashboard"
+msgstr ""
+
+#: library/addon/api/class-tgm-plugin-activation.php:212
+#: library/addon/api/class-tgm-plugin-activation.php:1966
+#@ tgmpa
+msgid "Plugin activated successfully."
+msgstr ""
+
+#: library/addon/api/class-tgm-plugin-activation.php:214
+#, php-format
+#@ tgmpa
+msgid "All plugins installed and activated successfully. %1$s"
+msgstr ""
+
+#: library/addon/api/class-tgm-plugin-activation.php:215
+#@ tgmpa
+msgid "Dismiss this notice"
+msgstr ""
+
+#: library/addon/api/class-tgm-plugin-activation.php:557
+#: library/addon/api/class-tgm-plugin-activation.php:2183
+#@ tgmpa
+msgid "Return to the Dashboard"
+msgstr ""
+
+#: library/addon/api/class-tgm-plugin-activation.php:1187
+#@ tgmpa
+msgid "Private Repository"
+msgstr ""
+
+#: library/addon/api/class-tgm-plugin-activation.php:1190
+#@ tgmpa
+msgid "Pre-Packaged"
+msgstr ""
+
+#: library/addon/api/class-tgm-plugin-activation.php:1195
+#@ tgmpa
+msgid "WordPress Repository"
+msgstr ""
+
+#: library/addon/api/class-tgm-plugin-activation.php:1198
+#@ tgmpa
+msgid "Required"
+msgstr ""
+
+#: library/addon/api/class-tgm-plugin-activation.php:1198
+#@ tgmpa
+msgid "Recommended"
+msgstr ""
+
+#: library/addon/api/class-tgm-plugin-activation.php:1201
+#@ tgmpa
+msgid "Not Installed"
+msgstr ""
+
+#: library/addon/api/class-tgm-plugin-activation.php:1203
+#@ tgmpa
+msgid "Installed But Not Activated"
+msgstr ""
+
+#: library/addon/api/class-tgm-plugin-activation.php:1305
+#: library/addon/api/class-tgm-plugin-activation.php:1413
+#@ tgmpa
+msgid "Install"
+msgstr ""
+
+#: library/addon/api/class-tgm-plugin-activation.php:1327
+#: library/addon/api/class-tgm-plugin-activation.php:1414
+#@ tgmpa
+msgid "Activate"
+msgstr ""
+
+#: library/addon/api/class-tgm-plugin-activation.php:1376
+#, php-format
+#@ tgmpa
+msgid "No plugins to install or activate. <a href=\"%1$s\" title=\"Return to the Dashboard\">Return to the Dashboard</a>"
+msgstr ""
+
+#: library/addon/api/class-tgm-plugin-activation.php:1392
+#@ tgmpa
+msgid "Plugin"
+msgstr ""
+
+#: library/addon/api/class-tgm-plugin-activation.php:1393
+#@ tgmpa
+msgid "Source"
+msgstr ""
+
+#: library/addon/api/class-tgm-plugin-activation.php:1394
+#@ tgmpa
+msgid "Type"
+msgstr ""
+
+#: library/addon/api/class-tgm-plugin-activation.php:1395
+#@ tgmpa
+msgid "Status"
+msgstr ""
+
+#: library/addon/api/class-tgm-plugin-activation.php:1523
+#@ tgmpa
+msgid "No plugins are available to be installed at this time."
+msgstr ""
+
+#: library/addon/api/class-tgm-plugin-activation.php:1631
+#@ tgmpa
+msgid "No plugins are available to be activated at this time."
+msgstr ""
+
+#. gettext fix: identical singular and plural forms found, that may be ambiguous! Please check the code!
+#: library/addon/api/class-tgm-plugin-activation.php:1653
+#: library/addon/api/class-tgm-plugin-activation.php:213
+#@ tgmpa
+msgid "The following plugin was activated successfully:"
+msgid_plural "The following plugins were activated successfully:"
+msgstr[0] ""
+msgstr[1] ""
+msgstr[2] ""
+msgstr[3] ""
+msgstr[4] ""
+msgstr[5] ""
+
+#: library/addon/api/class-tgm-plugin-activation.php:1949
+#@ tgmpa
+msgid "Install package not available."
+msgstr ""
+
+#: library/addon/api/class-tgm-plugin-activation.php:1950
+#, php-format
+#@ tgmpa
+msgid "Downloading install package from <span class=\"code\">%s</span>&#8230;"
+msgstr ""
+
+#: library/addon/api/class-tgm-plugin-activation.php:1951
+#@ tgmpa
+msgid "Unpacking the package&#8230;"
+msgstr ""
+
+#: library/addon/api/class-tgm-plugin-activation.php:1952
+#@ tgmpa
+msgid "Installing the plugin&#8230;"
+msgstr ""
+
+#: library/addon/api/class-tgm-plugin-activation.php:1953
+#@ tgmpa
+msgid "Plugin install failed."
+msgstr ""
+
+#: library/addon/api/class-tgm-plugin-activation.php:1954
+#@ tgmpa
+msgid "Plugin installed successfully."
+msgstr ""
+
+#: library/addon/api/class-tgm-plugin-activation.php:1965
+#@ tgmpa
+msgid "Plugin activation failed."
+msgstr ""
+
+#: library/addon/api/class-tgm-plugin-activation.php:2079
+#@ tgmpa
+msgid "The installation and activation process is starting. This process may take a while on some hosts, so please be patient."
+msgstr ""
+
+#: library/addon/api/class-tgm-plugin-activation.php:2080
+#, php-format
+#@ tgmpa
+msgid "%1$s installed and activated successfully."
+msgstr ""
+
+#: library/addon/api/class-tgm-plugin-activation.php:2080
+#: library/addon/api/class-tgm-plugin-activation.php:2089
+#@ tgmpa
+msgid "Show Details"
+msgstr ""
+
+#: library/addon/api/class-tgm-plugin-activation.php:2080
+#: library/addon/api/class-tgm-plugin-activation.php:2089
+#@ tgmpa
+msgid "Hide Details"
+msgstr ""
+
+#: library/addon/api/class-tgm-plugin-activation.php:2081
+#@ tgmpa
+msgid "All installations and activations have been completed."
+msgstr ""
+
+#: library/addon/api/class-tgm-plugin-activation.php:2082
+#, php-format
+#@ tgmpa
+msgid "Installing and Activating Plugin %1$s (%2$d/%3$d)"
+msgstr ""
+
+#: library/addon/api/class-tgm-plugin-activation.php:2086
+#@ tgmpa
+msgid "The installation process is starting. This process may take a while on some hosts, so please be patient."
+msgstr ""
+
+#: library/addon/api/class-tgm-plugin-activation.php:2087
+#, php-format
+#@ tgmpa
+msgid "An error occurred while installing %1$s: <strong>%2$s</strong>."
+msgstr ""
+
+#: library/addon/api/class-tgm-plugin-activation.php:2088
+#, php-format
+#@ tgmpa
+msgid "The installation of %1$s failed."
+msgstr ""
+
+#: library/addon/api/class-tgm-plugin-activation.php:2089
+#, php-format
+#@ tgmpa
+msgid "%1$s installed successfully."
+msgstr ""
+
+#: library/addon/api/class-tgm-plugin-activation.php:2090
+#@ tgmpa
+msgid "All installations have been completed."
+msgstr ""
+
+#: library/addon/api/class-tgm-plugin-activation.php:2091
+#, php-format
+#@ tgmpa
+msgid "Installing Plugin %1$s (%2$d/%3$d)"
+msgstr ""
+
+#: library/ajax.php:13
+#@ xmax-1.0.0
+msgid "Shortcode not found"
+msgstr ""
+
+#: library/ajax.php:38
+#: library/ajax.php:45
+#: library/ajax.php:79
+#@ xmax-1.0.0
+msgid "This sidebar is existing. Please enter other name."
+msgstr ""
+
+#: library/ajax.php:88
+#, php-format
+#@ xmax-1.0.0
+msgid "This sidebar is using for Template: %s - Layout: %s."
+msgstr ""
+
+#: library/ajax.php:260
+#@ xmax-1.0.0
+msgid "Contact Form:"
+msgstr ""
+
+#: library/ajax.php:266
+#@ xmax-1.0.0
+msgid "Oops! errors occured. Please try again ..."
+msgstr ""
+
+#: library/ajax.php:268
+#@ xmax-1.0.0
+msgid "Success! Your email address has been sent."
+msgstr ""
+
+#: library/ajax.php:326
+#@ xmax-1.0.0
+msgid "Content load found"
+msgstr ""
+
+#: library/backend.php:50
+#@ xmax-1.0.0
+msgid "Jobs"
+msgstr ""
+
+#: library/backend.php:51
+#@ xmax-1.0.0
+msgid "Facebook URL"
+msgstr ""
+
+#: library/backend.php:52
+#@ xmax-1.0.0
+msgid "Twitter URL"
+msgstr ""
+
+#: library/backend.php:53
+#@ xmax-1.0.0
+msgid "Dribbble URL"
+msgstr ""
+
+#: library/backend.php:54
+#@ xmax-1.0.0
+msgid "Pinterest URL"
+msgstr ""
+
+#: library/backend.php:55
+#@ xmax-1.0.0
+msgid "Flickr URL"
+msgstr ""
+
+#: library/backend.php:56
+#@ xmax-1.0.0
+msgid "Google Plus URL"
+msgstr ""
+
+#: library/backend.php:122
+#@ xmax-1.0.0
+msgid "Shortcodes"
+msgstr ""
+
+#: library/backend.php:123
+#@ xmax-1.0.0
+msgid "Grid"
+msgstr ""
+
+#: library/backend.php:124
+#@ xmax-1.0.0
+msgid "Container"
+msgstr ""
+
+#: library/backend.php:125
+#@ xmax-1.0.0
+msgid "Accordion"
+msgstr ""
+
+#: library/backend.php:126
+#@ xmax-1.0.0
+msgid "Toggle"
+msgstr ""
+
+#: library/backend.php:127
+#@ xmax-1.0.0
+msgid "Video"
+msgstr ""
+
+#: library/backend.php:128
+#: library/ini.php:400
+#@ xmax-1.0.0
+msgid "Youtube"
+msgstr ""
+
+#: library/backend.php:129
+#@ xmax-1.0.0
+msgid "Vimeo"
+msgstr ""
+
+#: library/backend.php:130
+#@ xmax-1.0.0
+msgid "Mp4"
+msgstr ""
+
+#: library/backend.php:131
+#@ xmax-1.0.0
+msgid "Dropcap"
+msgstr ""
+
+#: library/backend.php:132
+#: library/backend.php:135
+#@ xmax-1.0.0
+msgid "Square"
+msgstr ""
+
+#: library/backend.php:133
+#@ xmax-1.0.0
+msgid "Circle"
+msgstr ""
+
+#: library/backend.php:134
+#@ xmax-1.0.0
+msgid "Solid"
+msgstr ""
+
+#: library/backend.php:136
+#@ xmax-1.0.0
+msgid "Blockquote"
+msgstr ""
+
+#: library/backend.php:137
+#@ xmax-1.0.0
+msgid "Icon after"
+msgstr ""
+
+#: library/backend.php:138
+#@ xmax-1.0.0
+msgid "Icon before"
+msgstr ""
+
+#: library/backend.php:139
+#@ xmax-1.0.0
+msgid "Button"
+msgstr ""
+
+#: library/backend.php:140
+#@ xmax-1.0.0
+msgid "Icons"
+msgstr ""
+
+#: library/backend.php:141
+#@ xmax-1.0.0
+msgid "Alert box"
+msgstr ""
+
+#: library/backend.php:142
+#@ xmax-1.0.0
+msgid "Info"
+msgstr ""
+
+#: library/backend.php:143
+#@ xmax-1.0.0
+msgid "Success"
+msgstr ""
+
+#: library/backend.php:144
+#@ xmax-1.0.0
+msgid "Warning"
+msgstr ""
+
+#: library/backend.php:145
+#@ xmax-1.0.0
+msgid "Danger"
+msgstr ""
+
+#: library/backend.php:146
+#: library/cpanel/theme-options/contact.php:99
+#@ xmax-1.0.0
+msgid "Contact form"
+msgstr ""
+
+#: library/backend.php:148
+#@ xmax-1.0.0
+msgid "Please enter sidebar name!"
+msgstr ""
+
+#: library/backend.php:149
+#@ xmax-1.0.0
+msgid "Do you want to remove this sidebar?"
+msgstr ""
+
+#: library/backend.php:152
+#@ xmax-1.0.0
+msgid "Do you want to reset all setting to default?"
+msgstr ""
+
+#: library/backend.php:153
+#@ xmax-1.0.0
+msgid "Do you want to remove this custom info?"
+msgstr ""
+
+#: library/backend.php:156
+#@ xmax-1.0.0
+msgid "Media Center"
+msgstr ""
+
+#: library/backend.php:157
+#@ xmax-1.0.0
+msgid "Choose Image"
+msgstr ""
+
+#: library/backend.php:344
+#: library/cpanel/theme-options.php:44
+#@ xmax-1.0.0
+msgid "Theme Options"
+msgstr ""
+
+#: library/classes/bfithumb.class.php:133
+#@ default
+msgid "The server does not have ImageMagick or GD installed and/or enabled! Any of these libraries are required for WordPress to be able to resize images. Please contact your server administrator to enable this before continuing."
+msgstr ""
+
+#: library/classes/bfithumb.class.php:252
+#@ default
+msgid "Image rotate failed."
+msgstr ""
+
+#: library/classes/bfithumb.class.php:274
+#@ default
+msgid "Image opacity change failed."
+msgstr ""
+
+#: library/classes/bfithumb.class.php:353
+#@ default
+msgid "Image color change failed."
+msgstr ""
+
+#: library/classes/bfithumb.class.php:369
+#@ default
+msgid "Image grayscale failed."
+msgstr ""
+
+#: library/classes/bfithumb.class.php:385
+#@ default
+msgid "Image negate failed."
+msgstr ""
+
+#: library/classes/layout.class.php:90
+#@ xmax-1.0.0
+msgid "Select the layout"
+msgstr ""
+
+#: library/classes/layout.class.php:185
+#: library/frontend.php:123
+#: library/ini.php:169
+#@ xmax-1.0.0
+msgid "Home"
+msgstr ""
+
+#: library/classes/layout.class.php:229
+#, php-format
+#@ xmax-1.0.0
+msgid "Posts created by %1$s"
+msgstr ""
+
+#: library/classes/layout.class.php:234
+#, php-format
+#@ xmax-1.0.0
+msgid "Searched for \"%s\" return %s results"
+msgstr ""
+
+#: library/classes/layout.class.php:258
+#@ xmax-1.0.0
+msgid "Page not found"
+msgstr ""
+
+#: library/classes/layout.class.php:260
+#@ xmax-1.0.0
+msgid "Latest News"
+msgstr ""
+
+#: library/classes/posttype.class.php:75
+#: library/classes/posttype.class.php:80
+#, php-format
+#@ xmax-1.0.0
+msgid "%s updated. <a href=\"%s\">View %s</a>"
+msgstr ""
+
+#: library/classes/posttype.class.php:76
+#@ xmax-1.0.0
+msgid "Custom field updated."
+msgstr ""
+
+#: library/classes/posttype.class.php:77
+#@ xmax-1.0.0
+msgid "Custom field deleted."
+msgstr ""
+
+#: library/classes/posttype.class.php:78
+#: library/classes/posttype.class.php:88
+#: library/classes/posttype.class.php:89
+#, php-format
+#@ xmax-1.0.0
+msgid "%s updated."
+msgstr ""
+
+#: library/classes/posttype.class.php:79
+#, php-format
+#@ xmax-1.0.0
+msgid "%s restored to revision from %s"
+msgstr ""
+
+#: library/classes/posttype.class.php:81
+#, php-format
+#@ xmax-1.0.0
+msgid "%s saved."
+msgstr ""
+
+#: library/classes/posttype.class.php:82
+#, php-format
+#@ xmax-1.0.0
+msgid "%s submitted. <a target=\"_blank\" href=\"%s\">Preview %s</a>"
+msgstr ""
+
+#: library/classes/posttype.class.php:83
+#, php-format
+#@ xmax-1.0.0
+msgid "%s scheduled for: <strong>%s</strong>. <a target=\"_blank\" href=\"%s\">Preview %s</a>"
+msgstr ""
+
+#: library/classes/posttype.class.php:83
+#@ xmax-1.0.0
+msgid "M j, Y @ G:i"
+msgstr ""
+
+#: library/classes/posttype.class.php:84
+#, php-format
+#@ xmax-1.0.0
+msgid "%s draft updated. <a target=\"_blank\" href=\"%s\">Preview %s</a>"
+msgstr ""
+
+#: library/classes/posttype.class.php:336
+#: library/classes/posttype.class.php:337
+#: library/classes/posttype.class.php:426
+#@ xmax-1.0.0
+msgid "Add New"
+msgstr ""
+
+#: library/classes/posttype.class.php:339
+#: library/classes/posttype.class.php:427
+#@ xmax-1.0.0
+msgid "New"
+msgstr ""
+
+#: library/classes/posttype.class.php:340
+#: library/classes/posttype.class.php:421
+#@ xmax-1.0.0
+msgid "All"
+msgstr ""
+
+#: library/classes/posttype.class.php:341
+#: library/frontend.php:279
+#@ xmax-1.0.0
+msgid "View"
+msgstr ""
+
+#: library/classes/posttype.class.php:342
+#: library/classes/posttype.class.php:420
+#@ xmax-1.0.0
+msgid "Search"
+msgstr ""
+
+#: library/classes/posttype.class.php:343
+#: library/classes/posttype.class.php:344
+#: library/cpanel/theme-options/blog-posts.php:67
+#: library/cpanel/theme-options/elements.php:24
+#: library/cpanel/theme-options/general.php:158
+#: library/cpanel/theme-options/general.php:244
+#: library/cpanel/theme-options/single-post.php:163
+#: library/metaboxes/post.php:152
+#@ xmax-1.0.0
+msgid "No"
+msgstr ""
+
+#: library/classes/posttype.class.php:343
+#@ xmax-1.0.0
+msgid "found"
+msgstr ""
+
+#: library/classes/posttype.class.php:344
+#@ xmax-1.0.0
+msgid "found in Trash"
+msgstr ""
+
+#: library/classes/posttype.class.php:422
+#: library/classes/posttype.class.php:423
+#@ xmax-1.0.0
+msgid "Parent"
+msgstr ""
+
+#: library/classes/posttype.class.php:425
+#@ xmax-1.0.0
+msgid "Update"
+msgstr ""
+
+#: library/classes/posttype.class.php:427
+#@ xmax-1.0.0
+msgid "Name"
+msgstr ""
+
+#: library/classes/seo.class.php:20
+#@ xmax-1.0.0
+msgid "I recommend this page: "
+msgstr ""
+
+#: library/classes/seo.class.php:20
+#@ xmax-1.0.0
+msgid ". You can read it on: "
+msgstr ""
+
+#: library/classes/ui/complex/font.ui.class.php:32
+#@ xmax-1.0.0
+msgid "-- None (turn off this feature) --"
+msgstr ""
+
+#: library/classes/ui/complex/font.ui.class.php:163
+#@ xmax-1.0.0
+msgid "--None--"
+msgstr ""
+
+#: library/classes/ui/complex/font.ui.class.php:164
+#@ xmax-1.0.0
+msgid "Capitalize"
+msgstr ""
+
+#: library/classes/ui/complex/font.ui.class.php:165
+#@ xmax-1.0.0
+msgid "Lower Case"
+msgstr ""
+
+#: library/classes/ui/complex/font.ui.class.php:166
+#@ xmax-1.0.0
+msgid "Upper Case"
+msgstr ""
+
+#: library/classes/ui/complex/font.ui.class.php:172
+#@ xmax-1.0.0
+msgid "Grumpy wizards make toxic brew for the evil Queen and Jack"
+msgstr ""
+
+#: library/classes/ui/complex/gallery.ui.class.php:27
+#@ xmax-1.0.0
+msgid "Config"
+msgstr ""
+
+#: library/classes/ui/complex/icon.ui.class.php:25
+#: library/classes/ui/complex/sidebar.manager.ui.class.php:33
+#@ xmax-1.0.0
+msgid "Remove"
+msgstr ""
+
+#: library/classes/ui/complex/icon.ui.class.php:26
+#@ xmax-1.0.0
+msgid "Select icon"
+msgstr ""
+
+#: library/classes/ui/complex/layout.ui.class.php:40
+#@ xmax-1.0.0
+msgid "Parameter template_hierarchy is missing."
+msgstr ""
+
+#: library/classes/ui/complex/sidebar.manager.ui.class.php:21
+#@ xmax-1.0.0
+msgid "Add your sidebars below and then you can assign one of these sidebars from the individual posts, pages or archive, .."
+msgstr ""
+
+#: library/classes/ui/complex/sidebar.manager.ui.class.php:25
+#@ xmax-1.0.0
+msgid "Add sidebar"
+msgstr ""
+
+#: library/classes/ui/complex/sidebar.manager.ui.class.php:31
+#@ xmax-1.0.0
+msgid "Sidebar name"
+msgstr ""
+
+#: library/classes/ui/complex/sidebar.manager.ui.class.php:32
+#@ xmax-1.0.0
+msgid "Rename"
+msgstr ""
+
+#: library/classes/ui/radio/list/truefalse.radio.ui.class.php:21
+#@ xmax-1.0.0
+msgid "True"
+msgstr ""
+
+#: library/classes/ui/radio/list/truefalse.radio.ui.class.php:25
+#@ xmax-1.0.0
+msgid "False"
+msgstr ""
+
+#: library/classes/ui/select/list.page.ui.class.php:36
+#@ xmax-1.0.0
+msgid "-- Select Page --"
+msgstr ""
+
+#: library/classes/ui/select/list.post.ui.class.php:25
+#: library/classes/ui/select/taxonomy.ui.class.php:34
+#: library/classes/widget/posts.widget.class.php:203
+#: library/cpanel/theme-options/general.php:255
+#: library/widgets/posts-tabs-by-group_small_thumb.php:103
+#@ xmax-1.0.0
+msgid "-- Select --"
+msgstr ""
+
+#: library/classes/ui/text/multi.text.ui.class.php:44
+#@ xmax-1.0.0
+msgid "drag"
+msgstr ""
+
+#: library/classes/ui/text/multi.text.ui.class.php:45
+#@ xmax-1.0.0
+msgid "add"
+msgstr ""
+
+#: library/classes/ui/text/multi.text.ui.class.php:46
+#@ xmax-1.0.0
+msgid "del"
+msgstr ""
+
+#: library/classes/ui.class.php:110
+#@ xmax-1.0.0
+msgid "<blockquote class=\"kopa-ui-alert\">This is abstract class</blockquote>"
+msgstr ""
+
+#: library/classes/util.class.php:74
+#, php-format
+#@ xmax-1.0.0
+msgid "View all in %s"
+msgstr ""
+
+#: library/classes/util.class.php:403
+#@ xmax-1.0.0
+msgid "&nbsp;View"
+msgstr ""
+
+#: library/classes/util.class.php:405
+#@ xmax-1.0.0
+msgid "&nbsp;Views"
+msgstr ""
+
+#: library/classes/util.class.php:452
+#@ xmax-1.0.0
+msgid "&nbsp;Like"
+msgstr ""
+
+#: library/classes/util.class.php:454
+#@ xmax-1.0.0
+msgid "&nbsp;Likes"
+msgstr ""
+
+#: library/classes/util.class.php:477
+#@ xmax-1.0.0
+msgid "Comment Now"
+msgstr ""
+
+#: library/classes/util.class.php:480
+#@ xmax-1.0.0
+msgid "Comment"
+msgstr ""
+
+#: library/classes/util.class.php:483
+#@ xmax-1.0.0
+msgid "Comments"
+msgstr ""
+
+#: library/classes/util.class.php:508
+#@ xmax-1.0.0
+msgid "second"
+msgstr ""
+
+#: library/classes/util.class.php:509
+#@ xmax-1.0.0
+msgid "minute"
+msgstr ""
+
+#: library/classes/util.class.php:510
+#@ xmax-1.0.0
+msgid "hour"
+msgstr ""
+
+#: library/classes/util.class.php:511
+#@ xmax-1.0.0
+msgid "day"
+msgstr ""
+
+#: library/classes/util.class.php:512
+#@ xmax-1.0.0
+msgid "week"
+msgstr ""
+
+#: library/classes/util.class.php:513
+#@ xmax-1.0.0
+msgid "month"
+msgstr ""
+
+#: library/classes/util.class.php:514
+#@ xmax-1.0.0
+msgid "year"
+msgstr ""
+
+#: library/classes/util.class.php:515
+#@ xmax-1.0.0
+msgid "decade"
+msgstr ""
+
+#: library/classes/util.class.php:524
+#@ xmax-1.0.0
+msgid "ago"
+msgstr ""
+
+#: library/classes/util.class.php:527
+#@ xmax-1.0.0
+msgid "from now"
+msgstr ""
+
+#: library/classes/util.class.php:537
+#@ xmax-1.0.0
+msgid "s"
+msgstr ""
+
+#: library/classes/widget/posts.widget.class.php:29
+#: library/cpanel/theme-options/elements.php:56
+#: library/cpanel/theme-options/typography.php:92
+#: library/widgets/advertisement.php:24
+#: library/widgets/flickr.php:23
+#: library/widgets/posts-tabs-by-group_small_thumb.php:22
+#@ xmax-1.0.0
+msgid "Title"
+msgstr ""
+
+#: library/classes/widget/posts.widget.class.php:39
+#: library/cpanel/theme-options/general.php:286
+#: library/cpanel/theme-options/single-post.php:192
+#: library/widgets/posts-tabs-by-group_small_thumb.php:32
+#@ xmax-1.0.0
+msgid "Number of posts"
+msgstr ""
+
+#: library/classes/widget/posts.widget.class.php:49
+#@ xmax-1.0.0
+msgid "Excerpt character limit"
+msgstr ""
+
+#: library/classes/widget/posts.widget.class.php:59
+#@ xmax-1.0.0
+msgid "Is hide post title"
+msgstr ""
+
+#: library/classes/widget/posts.widget.class.php:70
+#@ xmax-1.0.0
+msgid "Is hide excerpt"
+msgstr ""
+
+#: library/classes/widget/posts.widget.class.php:81
+#: library/widgets/posts-tabs-by-group_small_thumb.php:42
+#@ xmax-1.0.0
+msgid "Is hide created date"
+msgstr ""
+
+#: library/classes/widget/posts.widget.class.php:92
+#: library/widgets/posts-tabs-by-group_small_thumb.php:53
+#@ xmax-1.0.0
+msgid "Is hide comments"
+msgstr ""
+
+#: library/classes/widget/posts.widget.class.php:103
+#@ xmax-1.0.0
+msgid "Is hide views"
+msgstr ""
+
+#: library/classes/widget/posts.widget.class.php:114
+#@ xmax-1.0.0
+msgid "Is hide readmore"
+msgstr ""
+
+#: library/classes/widget/posts.widget.class.php:131
+#: library/cpanel/theme-options/general.php:203
+#: library/cpanel/theme-options/single-post.php:50
+#: library/widgets/posts-tabs-by-group_small_thumb.php:307
+#@ xmax-1.0.0
+msgid "Categories"
+msgstr ""
+
+#: library/classes/widget/posts.widget.class.php:145
+#: library/cpanel/theme-options/general.php:215
+#: library/cpanel/theme-options/single-post.php:61
+#: library/widgets/posts-tabs-by-group_small_thumb.php:277
+#@ xmax-1.0.0
+msgid "Tags"
+msgstr ""
+
+#: library/classes/widget/posts.widget.class.php:159
+#: library/widgets/posts-tabs-by-group_small_thumb.php:292
+#@ xmax-1.0.0
+msgid "Post Format"
+msgstr ""
+
+#: library/classes/widget/posts.widget.class.php:173
+#: library/widgets/posts-tabs-by-group_small_thumb.php:84
+#@ xmax-1.0.0
+msgid "Order by"
+msgstr ""
+
+#: library/classes/widget/posts.widget.class.php:176
+#: library/widgets/posts-tabs-by-group_small_thumb.php:87
+#@ xmax-1.0.0
+msgid "Latest news"
+msgstr ""
+
+#: library/classes/widget/posts.widget.class.php:177
+#: library/widgets/posts-tabs-by-group_small_thumb.php:88
+#@ xmax-1.0.0
+msgid "Popular by view count"
+msgstr ""
+
+#: library/classes/widget/posts.widget.class.php:178
+#: library/widgets/posts-tabs-by-group_small_thumb.php:89
+#@ xmax-1.0.0
+msgid "Most comments"
+msgstr ""
+
+#: library/classes/widget/posts.widget.class.php:179
+#: library/widgets/posts-tabs-by-group_small_thumb.php:90
+#@ xmax-1.0.0
+msgid "Random"
+msgstr ""
+
+#: library/classes/widget/posts.widget.class.php:189
+#@ xmax-1.0.0
+msgid "Is combine condition by <i>Tags</i>, <i>Categories</i>, <i>Format</i>"
+msgstr ""
+
+#: library/classes/widget/posts.widget.class.php:200
+#: library/cpanel/theme-options/general.php:252
+#: library/widgets/posts-tabs-by-group_small_thumb.php:100
+#@ xmax-1.0.0
+msgid "Timestamp (ago)"
+msgstr ""
+
+#: library/classes/widget/posts.widget.class.php:204
+#: library/cpanel/theme-options/general.php:256
+#: library/widgets/posts-tabs-by-group_small_thumb.php:104
+#@ xmax-1.0.0
+msgid "1 week"
+msgstr ""
+
+#: library/classes/widget/posts.widget.class.php:205
+#: library/cpanel/theme-options/general.php:257
+#: library/widgets/posts-tabs-by-group_small_thumb.php:105
+#@ xmax-1.0.0
+msgid "2 weeks"
+msgstr ""
+
+#: library/classes/widget/posts.widget.class.php:206
+#: library/cpanel/theme-options/general.php:258
+#: library/widgets/posts-tabs-by-group_small_thumb.php:106
+#@ xmax-1.0.0
+msgid "3 weeks"
+msgstr ""
+
+#: library/classes/widget/posts.widget.class.php:207
+#: library/cpanel/theme-options/general.php:259
+#: library/widgets/posts-tabs-by-group_small_thumb.php:107
+#@ xmax-1.0.0
+msgid "1 months"
+msgstr ""
+
+#: library/classes/widget/posts.widget.class.php:208
+#: library/cpanel/theme-options/general.php:260
+#: library/widgets/posts-tabs-by-group_small_thumb.php:108
+#@ xmax-1.0.0
+msgid "2 months"
+msgstr ""
+
+#: library/classes/widget/posts.widget.class.php:209
+#: library/cpanel/theme-options/general.php:261
+#: library/widgets/posts-tabs-by-group_small_thumb.php:109
+#@ xmax-1.0.0
+msgid "3 months"
+msgstr ""
+
+#: library/classes/widget/posts.widget.class.php:210
+#: library/cpanel/theme-options/general.php:262
+#: library/widgets/posts-tabs-by-group_small_thumb.php:110
+#@ xmax-1.0.0
+msgid "4 months"
+msgstr ""
+
+#: library/classes/widget/posts.widget.class.php:211
+#: library/cpanel/theme-options/general.php:263
+#: library/widgets/posts-tabs-by-group_small_thumb.php:111
+#@ xmax-1.0.0
+msgid "5 months"
+msgstr ""
+
+#: library/classes/widget/posts.widget.class.php:212
+#: library/cpanel/theme-options/general.php:264
+#: library/widgets/posts-tabs-by-group_small_thumb.php:112
+#@ xmax-1.0.0
+msgid "6 months"
+msgstr ""
+
+#: library/classes/widget/posts.widget.class.php:213
+#: library/cpanel/theme-options/general.php:265
+#: library/widgets/posts-tabs-by-group_small_thumb.php:113
+#@ xmax-1.0.0
+msgid "7 months"
+msgstr ""
+
+#: library/classes/widget/posts.widget.class.php:214
+#: library/cpanel/theme-options/general.php:266
+#: library/widgets/posts-tabs-by-group_small_thumb.php:114
+#@ xmax-1.0.0
+msgid "8 months"
+msgstr ""
+
+#: library/classes/widget/posts.widget.class.php:215
+#: library/cpanel/theme-options/general.php:267
+#: library/widgets/posts-tabs-by-group_small_thumb.php:115
+#@ xmax-1.0.0
+msgid "9 months"
+msgstr ""
+
+#: library/classes/widget/posts.widget.class.php:216
+#: library/cpanel/theme-options/general.php:268
+#: library/widgets/posts-tabs-by-group_small_thumb.php:116
+#@ xmax-1.0.0
+msgid "10 months"
+msgstr ""
+
+#: library/classes/widget/posts.widget.class.php:217
+#: library/cpanel/theme-options/general.php:269
+#: library/widgets/posts-tabs-by-group_small_thumb.php:117
+#@ xmax-1.0.0
+msgid "11 months"
+msgstr ""
+
+#: library/classes/widget/posts.widget.class.php:218
+#: library/cpanel/theme-options/general.php:270
+#: library/widgets/posts-tabs-by-group_small_thumb.php:118
+#@ xmax-1.0.0
+msgid "1 year"
+msgstr ""
+
+#: library/classes/widget/posts.widget.class.php:219
+#: library/cpanel/theme-options/general.php:271
+#: library/widgets/posts-tabs-by-group_small_thumb.php:119
+#@ xmax-1.0.0
+msgid "2 years"
+msgstr ""
+
+#: library/classes/widget/posts.widget.class.php:220
+#: library/cpanel/theme-options/general.php:272
+#: library/widgets/posts-tabs-by-group_small_thumb.php:120
+#@ xmax-1.0.0
+msgid "3 years"
+msgstr ""
+
+#: library/classes/widget/posts.widget.class.php:221
+#: library/cpanel/theme-options/general.php:273
+#: library/widgets/posts-tabs-by-group_small_thumb.php:121
+#@ xmax-1.0.0
+msgid "4 years"
+msgstr ""
+
+#: library/classes/widget/posts.widget.class.php:222
+#: library/cpanel/theme-options/general.php:274
+#: library/widgets/posts-tabs-by-group_small_thumb.php:122
+#@ xmax-1.0.0
+msgid "5 years"
+msgstr ""
+
+#: library/classes/widget/posts.widget.class.php:223
+#: library/cpanel/theme-options/general.php:275
+#: library/widgets/posts-tabs-by-group_small_thumb.php:123
+#@ xmax-1.0.0
+msgid "6 years"
+msgstr ""
+
+#: library/classes/widget/posts.widget.class.php:224
+#: library/cpanel/theme-options/general.php:276
+#: library/widgets/posts-tabs-by-group_small_thumb.php:124
+#@ xmax-1.0.0
+msgid "7 years"
+msgstr ""
+
+#: library/classes/widget/posts.widget.class.php:225
+#: library/cpanel/theme-options/general.php:277
+#: library/widgets/posts-tabs-by-group_small_thumb.php:125
+#@ xmax-1.0.0
+msgid "8 years"
+msgstr ""
+
+#: library/classes/widget/posts.widget.class.php:226
+#: library/cpanel/theme-options/general.php:278
+#: library/widgets/posts-tabs-by-group_small_thumb.php:126
+#@ xmax-1.0.0
+msgid "9 years"
+msgstr ""
+
+#: library/classes/widget/posts.widget.class.php:227
+#: library/cpanel/theme-options/general.php:279
+#: library/widgets/posts-tabs-by-group_small_thumb.php:127
+#@ xmax-1.0.0
+msgid "10 years"
+msgstr ""
+
+#: library/cpanel/layout-manager.php:33
+#@ xmax-1.0.0
+msgid "Layout & Sidebar Manager"
+msgstr ""
+
+#: library/cpanel/layout-manager.php:34
+#: library/cpanel/sidebar-manager.php:56
+#: library/cpanel/theme-options.php:45
+#@ xmax-1.0.0
+msgid "Visit author URL:"
+msgstr ""
+
+#: library/cpanel/layout-manager.php:39
+#: library/cpanel/layout-manager.php:73
+#: library/cpanel/theme-options.php:50
+#: library/cpanel/theme-options.php:99
+#@ xmax-1.0.0
+msgid "Save"
+msgstr ""
+
+#: library/cpanel/sidebar-manager.php:23
+#@ xmax-1.0.0
+msgid "Sidebars"
+msgstr ""
+
+#: library/cpanel/sidebar-manager.php:55
+#@ xmax-1.0.0
+msgid "Sidebar Manage"
+msgstr ""
+
+#: library/cpanel/theme-options/blog-posts.php:14
+#@ xmax-1.0.0
+msgid "Blog post - layout 1"
+msgstr ""
+
+#: library/cpanel/theme-options/blog-posts.php:21
+#@ xmax-1.0.0
+msgid "For each article in list, show"
+msgstr ""
+
+#: library/cpanel/theme-options/blog-posts.php:27
+#@ xmax-1.0.0
+msgid "Excerpt"
+msgstr ""
+
+#: library/cpanel/theme-options/blog-posts.php:31
+#@ xmax-1.0.0
+msgid "Full content"
+msgstr ""
+
+#: library/cpanel/theme-options/blog-posts.php:35
+#@ xmax-1.0.0
+msgid "Limit number characters"
+msgstr ""
+
+#: library/cpanel/theme-options/blog-posts.php:63
+#@ xmax-1.0.0
+msgid "Display content formatted"
+msgstr ""
+
+#: library/cpanel/theme-options/blog-posts.php:65
+#@ xmax-1.0.0
+msgid "If value is <code>Yes</code>, thumbnails has been replaced by video, audio or gallery shortcode"
+msgstr ""
+
+#: library/cpanel/theme-options/blog-posts.php:66
+#: library/cpanel/theme-options/elements.php:23
+#: library/cpanel/theme-options/general.php:157
+#: library/cpanel/theme-options/general.php:243
+#: library/cpanel/theme-options/single-post.php:162
+#: library/metaboxes/post.php:151
+#@ xmax-1.0.0
+msgid "Yes"
+msgstr ""
+
+#: library/cpanel/theme-options/blog-posts.php:75
+#: library/cpanel/theme-options/single-post.php:184
+#: library/widgets/posts-tabs-by-group_small_thumb.php:72
+#@ xmax-1.0.0
+msgid "Category"
+msgstr ""
+
+#: library/cpanel/theme-options/blog-posts.php:77
+#: library/cpanel/theme-options/blog-posts.php:88
+#: library/cpanel/theme-options/blog-posts.php:99
+#: library/cpanel/theme-options/elements.php:58
+#: library/cpanel/theme-options/elements.php:67
+#: library/cpanel/theme-options/general.php:119
+#: library/cpanel/theme-options/general.php:345
+#: library/cpanel/theme-options/single-post.php:29
+#: library/cpanel/theme-options/single-post.php:41
+#: library/cpanel/theme-options/single-post.php:52
+#: library/cpanel/theme-options/single-post.php:63
+#: library/cpanel/theme-options/single-post.php:74
+#: library/cpanel/theme-options/single-post.php:85
+#: library/cpanel/theme-options/single-post.php:96
+#: library/cpanel/theme-options/single-post.php:118
+#: library/cpanel/theme-options/single-post.php:129
+#: library/cpanel/theme-options/single-post.php:151
+#: library/cpanel/theme-options/single-post.php:218
+#@ xmax-1.0.0
+msgid "Show"
+msgstr ""
+
+#: library/cpanel/theme-options/blog-posts.php:78
+#: library/cpanel/theme-options/blog-posts.php:89
+#: library/cpanel/theme-options/blog-posts.php:100
+#: library/cpanel/theme-options/elements.php:59
+#: library/cpanel/theme-options/elements.php:68
+#: library/cpanel/theme-options/general.php:120
+#: library/cpanel/theme-options/general.php:346
+#: library/cpanel/theme-options/single-post.php:30
+#: library/cpanel/theme-options/single-post.php:42
+#: library/cpanel/theme-options/single-post.php:53
+#: library/cpanel/theme-options/single-post.php:64
+#: library/cpanel/theme-options/single-post.php:75
+#: library/cpanel/theme-options/single-post.php:86
+#: library/cpanel/theme-options/single-post.php:97
+#: library/cpanel/theme-options/single-post.php:119
+#: library/cpanel/theme-options/single-post.php:130
+#: library/cpanel/theme-options/single-post.php:152
+#: library/cpanel/theme-options/single-post.php:219
+#@ xmax-1.0.0
+msgid "Hide"
+msgstr ""
+
+#: library/cpanel/theme-options/blog-posts.php:86
+#@ xmax-1.0.0
+msgid "Created Date"
+msgstr ""
+
+#: library/cpanel/theme-options/blog-posts.php:97
+#@ xmax-1.0.0
+msgid "Comment count"
+msgstr ""
+
+#: library/cpanel/theme-options/color-scheme.php:14
+#@ xmax-1.0.0
+msgid "Pre defined colors"
+msgstr ""
+
+#: library/cpanel/theme-options/color-scheme.php:94
+#@ xmax-1.0.0
+msgid "Custom colors"
+msgstr ""
+
+#: library/cpanel/theme-options/color-scheme.php:102
+#@ xmax-1.0.0
+msgid "Primary color"
+msgstr ""
+
+#: library/cpanel/theme-options/contact.php:14
+#@ xmax-1.0.0
+msgid "Contact Infomation"
+msgstr ""
+
+#: library/cpanel/theme-options/contact.php:21
+#: library/cpanel/theme-options/contact.php:96
+#@ xmax-1.0.0
+msgid "Caption"
+msgstr ""
+
+#: library/cpanel/theme-options/contact.php:24
+#@ xmax-1.0.0
+msgid "Contact information"
+msgstr ""
+
+#: library/cpanel/theme-options/contact.php:30
+#: library/cpanel/theme-options/contact.php:105
+#@ xmax-1.0.0
+msgid "Descripton"
+msgstr ""
+
+#: library/cpanel/theme-options/contact.php:42
+#@ xmax-1.0.0
+msgid "Phone number"
+msgstr ""
+
+#: library/cpanel/theme-options/contact.php:49
+#@ xmax-1.0.0
+msgid "Working time"
+msgstr ""
+
+#: library/cpanel/theme-options/contact.php:56
+#@ xmax-1.0.0
+msgid "Email(s)"
+msgstr ""
+
+#: library/cpanel/theme-options/contact.php:63
+#@ xmax-1.0.0
+msgid "Address"
+msgstr ""
+
+#: library/cpanel/theme-options/contact.php:70
+#@ xmax-1.0.0
+msgid "Google Map"
+msgstr ""
+
+#: library/cpanel/theme-options/contact.php:71
+#@ xmax-1.0.0
+msgid "How to get it? Click"
+msgstr ""
+
+#: library/cpanel/theme-options/contact.php:71
+#@ xmax-1.0.0
+msgid "here"
+msgstr ""
+
+#: library/cpanel/theme-options/contact.php:78
+#@ xmax-1.0.0
+msgid "Gmap Marker"
+msgstr ""
+
+#: library/cpanel/theme-options/contact.php:89
+#@ xmax-1.0.0
+msgid "Contact Form"
+msgstr ""
+
+#: library/cpanel/theme-options/contact.php:118
+#@ xmax-1.0.0
+msgid "Mail Reply Template"
+msgstr ""
+
+#: library/cpanel/theme-options/custom-css.php:13
+#: library/ini.php:520
+#@ xmax-1.0.0
+msgid "Custom CSS"
+msgstr ""
+
+#: library/cpanel/theme-options/elements.php:13
+#@ xmax-1.0.0
+msgid "Lightbox (Pretty Photo)"
+msgstr ""
+
+#: library/cpanel/theme-options/elements.php:20
+#@ xmax-1.0.0
+msgid "Play video on lighbox"
+msgstr ""
+
+#: library/cpanel/theme-options/elements.php:30
+#@ xmax-1.0.0
+msgid "Skin"
+msgstr ""
+
+#: library/cpanel/theme-options/elements.php:34
+#@ xmax-1.0.0
+msgid "Default"
+msgstr ""
+
+#: library/cpanel/theme-options/elements.php:35
+#: library/ini.php:240
+#@ xmax-1.0.0
+msgid "Facebook"
+msgstr ""
+
+#: library/cpanel/theme-options/elements.php:36
+#@ xmax-1.0.0
+msgid "Dark rounded"
+msgstr ""
+
+#: library/cpanel/theme-options/elements.php:37
+#@ xmax-1.0.0
+msgid "Dark square"
+msgstr ""
+
+#: library/cpanel/theme-options/elements.php:38
+#@ xmax-1.0.0
+msgid "Light rounded"
+msgstr ""
+
+#: library/cpanel/theme-options/elements.php:39
+#@ xmax-1.0.0
+msgid "Light square"
+msgstr ""
+
+#: library/cpanel/theme-options/elements.php:46
+#@ xmax-1.0.0
+msgid "Modal mode"
+msgstr ""
+
+#: library/cpanel/theme-options/elements.php:47
+#@ xmax-1.0.0
+msgid "If set to Yes, only the close button will close the window"
+msgstr ""
+
+#: library/cpanel/theme-options/elements.php:49
+#: library/cpanel/theme-options/general.php:334
+#@ xmax-1.0.0
+msgid "Enable"
+msgstr ""
+
+#: library/cpanel/theme-options/elements.php:50
+#: library/cpanel/theme-options/general.php:335
+#@ xmax-1.0.0
+msgid "Disable"
+msgstr ""
+
+#: library/cpanel/theme-options/elements.php:65
+#@ xmax-1.0.0
+msgid "Sharing with Facebook, Twitter"
+msgstr ""
+
+#: library/cpanel/theme-options/elements.php:74
+#@ xmax-1.0.0
+msgid "Overlay Opacity"
+msgstr ""
+
+#: library/cpanel/theme-options/elements.php:75
+#@ xmax-1.0.0
+msgid "Value between 0% and 100%"
+msgstr ""
+
+#: library/cpanel/theme-options/general.php:19
+#@ xmax-1.0.0
+msgid "Logo - Favicon - Apple Icon"
+msgstr ""
+
+#: library/cpanel/theme-options/general.php:26
+#@ xmax-1.0.0
+msgid "Logo"
+msgstr ""
+
+#: library/cpanel/theme-options/general.php:36
+#: library/cpanel/theme-options/typography.php:125
+#@ xmax-1.0.0
+msgid "Top"
+msgstr ""
+
+#: library/cpanel/theme-options/general.php:37
+#@ xmax-1.0.0
+msgid "Margin:"
+msgstr ""
+
+#: library/cpanel/theme-options/general.php:47
+#: library/cpanel/theme-options/typography.php:141
+#@ xmax-1.0.0
+msgid "Bottom"
+msgstr ""
+
+#: library/cpanel/theme-options/general.php:58
+#@ xmax-1.0.0
+msgid "Left"
+msgstr ""
+
+#: library/cpanel/theme-options/general.php:69
+#: library/ini.php:147
+#@ xmax-1.0.0
+msgid "Right"
+msgstr ""
+
+#: library/cpanel/theme-options/general.php:80
+#@ xmax-1.0.0
+msgid "Logo Small"
+msgstr ""
+
+#: library/cpanel/theme-options/general.php:88
+#@ xmax-1.0.0
+msgid "Favicon"
+msgstr ""
+
+#: library/cpanel/theme-options/general.php:96
+#@ xmax-1.0.0
+msgid "Apple Icon"
+msgstr ""
+
+#: library/cpanel/theme-options/general.php:97
+#@ xmax-1.0.0
+msgid "Upload your <a target=\"_blank\" href=\"https://developer.apple.com/library/ios/documentation/AppleApplications/Reference/SafariWebContent/ConfiguringWebApplications/ConfiguringWebApplications.html\">apple icon</a> (152x152). This image will be crop to multi size for iPhone(retina), iPad(retina)"
+msgstr ""
+
+#: library/cpanel/theme-options/general.php:107
+#@ xmax-1.0.0
+msgid "Header"
+msgstr ""
+
+#: library/cpanel/theme-options/general.php:117
+#@ xmax-1.0.0
+msgid "Search form"
+msgstr ""
+
+#: library/cpanel/theme-options/general.php:130
+#@ xmax-1.0.0
+msgid "Top Banner"
+msgstr ""
+
+#: library/cpanel/theme-options/general.php:137
+#@ xmax-1.0.0
+msgid "Image"
+msgstr ""
+
+#: library/cpanel/theme-options/general.php:145
+#: library/widgets/advertisement.php:59
+#@ xmax-1.0.0
+msgid "Link to"
+msgstr ""
+
+#: library/cpanel/theme-options/general.php:155
+#@ xmax-1.0.0
+msgid "Open on new Tab"
+msgstr ""
+
+#: library/cpanel/theme-options/general.php:164
+#@ xmax-1.0.0
+msgid "Custom content"
+msgstr ""
+
+#: library/cpanel/theme-options/general.php:165
+#@ xmax-1.0.0
+msgid "E.g. Google adsense code, or your custom HTML,..."
+msgstr ""
+
+#: library/cpanel/theme-options/general.php:180
+#@ xmax-1.0.0
+msgid "Headline"
+msgstr ""
+
+#: library/cpanel/theme-options/general.php:187
+#@ xmax-1.0.0
+msgid "Label line 1"
+msgstr ""
+
+#: library/cpanel/theme-options/general.php:189
+#@ xmax-1.0.0
+msgid "Latest"
+msgstr ""
+
+#: library/cpanel/theme-options/general.php:195
+#@ xmax-1.0.0
+msgid "Label line 2"
+msgstr ""
+
+#: library/cpanel/theme-options/general.php:197
+#@ xmax-1.0.0
+msgid "News"
+msgstr ""
+
+#: library/cpanel/theme-options/general.php:227
+#@ xmax-1.0.0
+msgid "Post formats"
+msgstr ""
+
+#: library/cpanel/theme-options/general.php:241
+#@ xmax-1.0.0
+msgid "Relation"
+msgstr ""
+
+#: library/cpanel/theme-options/general.php:242
+#@ xmax-1.0.0
+msgid "Combine condition by <code>Tags</code> <code>Categories</code> and <code>Format</code>"
+msgstr ""
+
+#: library/cpanel/theme-options/general.php:287
+#@ xmax-1.0.0
+msgid "Select <code>0</code> to hide headline."
+msgstr ""
+
+#: library/cpanel/theme-options/general.php:301
+#@ xmax-1.0.0
+msgid "Footer"
+msgstr ""
+
+#: library/cpanel/theme-options/general.php:308
+#@ xmax-1.0.0
+msgid "Footer information"
+msgstr ""
+
+#: library/cpanel/theme-options/general.php:309
+#@ xmax-1.0.0
+msgid "Enter the content you want to display in your footer (e.g. copyright text)"
+msgstr ""
+
+#: library/cpanel/theme-options/general.php:323
+#@ xmax-1.0.0
+msgid "System"
+msgstr ""
+
+#: library/cpanel/theme-options/general.php:332
+#@ xmax-1.0.0
+msgid "Custom thumbnail for each post"
+msgstr ""
+
+#: library/cpanel/theme-options/general.php:343
+#@ xmax-1.0.0
+msgid "Breadcrumb"
+msgstr ""
+
+#: library/cpanel/theme-options/single-post.php:18
+#@ xmax-1.0.0
+msgid "Metadata"
+msgstr ""
+
+#: library/cpanel/theme-options/single-post.php:27
+#@ xmax-1.0.0
+msgid "Thumbnail (standard post)"
+msgstr ""
+
+#: library/cpanel/theme-options/single-post.php:38
+#@ xmax-1.0.0
+msgid "Thumbnail (other format)"
+msgstr ""
+
+#: library/cpanel/theme-options/single-post.php:39
+#@ xmax-1.0.0
+msgid "Other format e.g. <code>Video</code> <code>Audio</code> <code>Gallery</code> <code>Aside</code> <code>Quote</code> <code>Status</code> ..."
+msgstr ""
+
+#: library/cpanel/theme-options/single-post.php:72
+#@ xmax-1.0.0
+msgid "Created date"
+msgstr ""
+
+#: library/cpanel/theme-options/single-post.php:83
+#@ xmax-1.0.0
+msgid "Number of comments"
+msgstr ""
+
+#: library/cpanel/theme-options/single-post.php:94
+#@ xmax-1.0.0
+msgid "Share buttons"
+msgstr ""
+
+#: library/cpanel/theme-options/single-post.php:107
+#: library/ini.php:208
+#@ xmax-1.0.0
+msgid "Author"
+msgstr ""
+
+#: library/cpanel/theme-options/single-post.php:116
+#@ xmax-1.0.0
+msgid "Author information"
+msgstr ""
+
+#: library/cpanel/theme-options/single-post.php:127
+#@ xmax-1.0.0
+msgid "Author social links"
+msgstr ""
+
+#: library/cpanel/theme-options/single-post.php:140
+#@ xmax-1.0.0
+msgid "Previous & Next Post Links"
+msgstr ""
+
+#: library/cpanel/theme-options/single-post.php:149
+#@ xmax-1.0.0
+msgid "Prev & next post links"
+msgstr ""
+
+#: library/cpanel/theme-options/single-post.php:160
+#@ xmax-1.0.0
+msgid "Is same category"
+msgstr ""
+
+#: library/cpanel/theme-options/single-post.php:172
+#@ xmax-1.0.0
+msgid "Related Post"
+msgstr ""
+
+#: library/cpanel/theme-options/single-post.php:181
+#@ xmax-1.0.0
+msgid "Get by"
+msgstr ""
+
+#: library/cpanel/theme-options/single-post.php:185
+#: library/widgets/posts-tabs-by-group_small_thumb.php:73
+#@ xmax-1.0.0
+msgid "Tag"
+msgstr ""
+
+#: library/cpanel/theme-options/single-post.php:193
+#@ xmax-1.0.0
+msgid "Select <code>0</code> to hide this section."
+msgstr ""
+
+#: library/cpanel/theme-options/single-post.php:207
+#@ xmax-1.0.0
+msgid "Comment System"
+msgstr ""
+
+#: library/cpanel/theme-options/single-post.php:216
+#@ xmax-1.0.0
+msgid "Default comment system"
+msgstr ""
+
+#: library/cpanel/theme-options/typography.php:34
+#@ xmax-1.0.0
+msgid "Common"
+msgstr ""
+
+#: library/cpanel/theme-options/typography.php:51
+#@ xmax-1.0.0
+msgid "Body"
+msgstr ""
+
+#: library/cpanel/theme-options/typography.php:59
+#@ xmax-1.0.0
+msgid "Widget title (main)"
+msgstr ""
+
+#: library/cpanel/theme-options/typography.php:67
+#@ xmax-1.0.0
+msgid "Widget title (footer)"
+msgstr ""
+
+#: library/cpanel/theme-options/typography.php:75
+#@ xmax-1.0.0
+msgid "Post | Page"
+msgstr ""
+
+#: library/cpanel/theme-options/typography.php:100
+#@ xmax-1.0.0
+msgid "Content"
+msgstr ""
+
+#: library/cpanel/theme-options/typography.php:108
+#@ xmax-1.0.0
+msgid "Navigation"
+msgstr ""
+
+#: library/cpanel/theme-options/typography.php:133
+#@ xmax-1.0.0
+msgid "Primary"
+msgstr ""
+
+#: library/cpanel/theme-options/typography.php:149
+#@ xmax-1.0.0
+msgid "Heading"
+msgstr ""
+
+#: library/cpanel/theme-options/typography.php:166
+#@ xmax-1.0.0
+msgid "H1"
+msgstr ""
+
+#: library/cpanel/theme-options/typography.php:174
+#@ xmax-1.0.0
+msgid "H2"
+msgstr ""
+
+#: library/cpanel/theme-options/typography.php:182
+#@ xmax-1.0.0
+msgid "H3"
+msgstr ""
+
+#: library/cpanel/theme-options/typography.php:190
+#@ xmax-1.0.0
+msgid "H4"
+msgstr ""
+
+#: library/cpanel/theme-options/typography.php:198
+#@ xmax-1.0.0
+msgid "H5"
+msgstr ""
+
+#: library/cpanel/theme-options/typography.php:206
+#@ xmax-1.0.0
+msgid "H6"
+msgstr ""
+
+#: library/cpanel/theme-options.php:39
+#@ xmax-1.0.0
+msgid "Reset"
+msgstr ""
+
+#: library/frontend.php:23
+#@ xmax-1.0.0
+msgid "Top Menu"
+msgstr ""
+
+#: library/frontend.php:24
+#@ xmax-1.0.0
+msgid "Main Menu"
+msgstr ""
+
+#: library/frontend.php:25
+#@ xmax-1.0.0
+msgid "Footer Menu"
+msgstr ""
+
+#: library/frontend.php:275
+#: searchform.php:2
+#@ xmax-1.0.0
+msgid "Search..."
+msgstr ""
+
+#: library/frontend.php:276
+#: library/frontend.php:278
+#@ xmax-1.0.0
+msgid "Loading..."
+msgstr ""
+
+#: library/frontend.php:277
+#@ xmax-1.0.0
+msgid "Load more"
+msgstr ""
+
+#: library/frontend.php:280
+#@ xmax-1.0.0
+msgid "Views"
+msgstr ""
+
+#: library/frontend.php:283
+#@ xmax-1.0.0
+msgid "Checking"
+msgstr ""
+
+#: library/frontend.php:284
+#@ xmax-1.0.0
+msgid "Submit"
+msgstr ""
+
+#: library/frontend.php:285
+#@ xmax-1.0.0
+msgid "Sending..."
+msgstr ""
+
+#: library/frontend.php:288
+#@ xmax-1.0.0
+msgid "Your captcha is incorrect. Please try again"
+msgstr ""
+
+#: library/frontend.php:289
+#@ xmax-1.0.0
+msgid "Captcha is required"
+msgstr ""
+
+#: library/frontend.php:292
+#@ xmax-1.0.0
+msgid "Please enter your name"
+msgstr ""
+
+#: library/frontend.php:293
+#: library/frontend.php:305
+#@ xmax-1.0.0
+msgid "At least {0} characters required"
+msgstr ""
+
+#: library/frontend.php:296
+#@ xmax-1.0.0
+msgid "Please enter your email"
+msgstr ""
+
+#: library/frontend.php:297
+#@ xmax-1.0.0
+msgid "Please enter a valid email"
+msgstr ""
+
+#: library/frontend.php:300
+#@ xmax-1.0.0
+msgid "Please enter your url"
+msgstr ""
+
+#: library/frontend.php:301
+#@ xmax-1.0.0
+msgid "Please enter a valid url"
+msgstr ""
+
+#: library/frontend.php:304
+#@ xmax-1.0.0
+msgid "Please enter a message"
+msgstr ""
+
+#: library/frontend.php:461
+#@ xmax-1.0.0
+msgid "Related articles"
+msgstr ""
+
+#: library/frontend.php:546
+#@ xmax-1.0.0
+msgid "Follow me on:"
+msgstr ""
+
+#: library/frontend.php:557
+#: library/frontend.php:564
+#, php-format
+#@ xmax-1.0.0
+msgid "Follow author %s on %s"
+msgstr ""
+
+#: library/ini.php:15
+#@ xmax-1.0.0
+msgid "Widget Area 1"
+msgstr ""
+
+#: library/ini.php:16
+#@ xmax-1.0.0
+msgid "Widget Area 5"
+msgstr ""
+
+#: library/ini.php:17
+#@ xmax-1.0.0
+msgid "Widget Area 6"
+msgstr ""
+
+#: library/ini.php:18
+#@ xmax-1.0.0
+msgid "Widget Area 7"
+msgstr ""
+
+#: library/ini.php:19
+#@ xmax-1.0.0
+msgid "Widget Area 8"
+msgstr ""
+
+#: library/ini.php:20
+#@ xmax-1.0.0
+msgid "Widget Area 9"
+msgstr ""
+
+#: library/ini.php:21
+#@ xmax-1.0.0
+msgid "Widget Area 10"
+msgstr ""
+
+#: library/ini.php:36
+#@ xmax-1.0.0
+msgid "Blog Page 1"
+msgstr ""
+
+#: library/ini.php:48
+#@ xmax-1.0.0
+msgid "Single Post 1"
+msgstr ""
+
+#: library/ini.php:59
+#@ xmax-1.0.0
+msgid "Single Post 2"
+msgstr ""
+
+#: library/ini.php:72
+#@ xmax-1.0.0
+msgid "Static Page (Fullwidth)"
+msgstr ""
+
+#: library/ini.php:83
+#@ xmax-1.0.0
+msgid "Static Page (Right Sidebar)"
+msgstr ""
+
+#: library/ini.php:95
+#@ xmax-1.0.0
+msgid "Contact Page"
+msgstr ""
+
+#: library/ini.php:106
+#@ xmax-1.0.0
+msgid "Media Page"
+msgstr ""
+
+#: library/ini.php:119
+#@ xmax-1.0.0
+msgid "Static Page - Timeline"
+msgstr ""
+
+#: library/ini.php:126
+#@ xmax-1.0.0
+msgid "Error 404"
+msgstr ""
+
+#: library/ini.php:146
+#@ xmax-1.0.0
+msgid "-- None --"
+msgstr ""
+
+#: library/ini.php:148
+#@ xmax-1.0.0
+msgid "Footer 1"
+msgstr ""
+
+#: library/ini.php:149
+#@ xmax-1.0.0
+msgid "Footer 2"
+msgstr ""
+
+#: library/ini.php:150
+#@ xmax-1.0.0
+msgid "Footer 3"
+msgstr ""
+
+#: library/ini.php:151
+#@ xmax-1.0.0
+msgid "Footer 4"
+msgstr ""
+
+#: library/ini.php:152
+#@ xmax-1.0.0
+msgid "Media - Top"
+msgstr ""
+
+#: library/ini.php:153
+#@ xmax-1.0.0
+msgid "Media - Bottom"
+msgstr ""
+
+#: library/ini.php:176
+#: library/ini.php:500
+#@ xmax-1.0.0
+msgid "Single Post"
+msgstr ""
+
+#: library/ini.php:184
+#@ xmax-1.0.0
+msgid "Static Page"
+msgstr ""
+
+#: library/ini.php:194
+#@ xmax-1.0.0
+msgid "Archive"
+msgstr ""
+
+#: library/ini.php:201
+#@ xmax-1.0.0
+msgid "Category | Tag"
+msgstr ""
+
+#: library/ini.php:215
+#@ xmax-1.0.0
+msgid "Search Result"
+msgstr ""
+
+#: library/ini.php:222
+#@ xmax-1.0.0
+msgid "404 Page not found"
+msgstr ""
+
+#: library/ini.php:245
+#@ xmax-1.0.0
+msgid "Dribbble"
+msgstr ""
+
+#: library/ini.php:250
+#@ xmax-1.0.0
+msgid "Linkedin"
+msgstr ""
+
+#: library/ini.php:255
+#@ xmax-1.0.0
+msgid "Pinterest"
+msgstr ""
+
+#: library/ini.php:260
+#@ xmax-1.0.0
+msgid "Google plus"
+msgstr ""
+
+#: library/ini.php:265
+#@ xmax-1.0.0
+msgid "Twitter"
+msgstr ""
+
+#: library/ini.php:270
+#@ xmax-1.0.0
+msgid "Adn"
+msgstr ""
+
+#: library/ini.php:275
+#@ xmax-1.0.0
+msgid "Android"
+msgstr ""
+
+#: library/ini.php:280
+#@ xmax-1.0.0
+msgid "Apple"
+msgstr ""
+
+#: library/ini.php:285
+#@ xmax-1.0.0
+msgid "Bitbucket"
+msgstr ""
+
+#: library/ini.php:290
+#@ xmax-1.0.0
+msgid "Btc"
+msgstr ""
+
+#: library/ini.php:295
+#@ xmax-1.0.0
+msgid "Css3"
+msgstr ""
+
+#: library/ini.php:300
+#@ xmax-1.0.0
+msgid "Dropbox"
+msgstr ""
+
+#: library/ini.php:305
+#@ xmax-1.0.0
+msgid "Flickr"
+msgstr ""
+
+#: library/ini.php:310
+#@ xmax-1.0.0
+msgid "Foursquare"
+msgstr ""
+
+#: library/ini.php:315
+#@ xmax-1.0.0
+msgid "Github"
+msgstr ""
+
+#: library/ini.php:320
+#@ xmax-1.0.0
+msgid "Gittip"
+msgstr ""
+
+#: library/ini.php:325
+#@ xmax-1.0.0
+msgid "Html5"
+msgstr ""
+
+#: library/ini.php:330
+#@ xmax-1.0.0
+msgid "Instagram"
+msgstr ""
+
+#: library/ini.php:335
+#@ xmax-1.0.0
+msgid "Linux"
+msgstr ""
+
+#: library/ini.php:340
+#@ xmax-1.0.0
+msgid "Pagelines"
+msgstr ""
+
+#: library/ini.php:345
+#@ xmax-1.0.0
+msgid "Maxcdn"
+msgstr ""
+
+#: library/ini.php:350
+#@ xmax-1.0.0
+msgid "Renren"
+msgstr ""
+
+#: library/ini.php:355
+#@ xmax-1.0.0
+msgid "Skype"
+msgstr ""
+
+#: library/ini.php:360
+#@ xmax-1.0.0
+msgid "Stack exchange"
+msgstr ""
+
+#: library/ini.php:365
+#@ xmax-1.0.0
+msgid "Stack overflow"
+msgstr ""
+
+#: library/ini.php:370
+#@ xmax-1.0.0
+msgid "Trello"
+msgstr ""
+
+#: library/ini.php:375
+#@ xmax-1.0.0
+msgid "Tumblr"
+msgstr ""
+
+#: library/ini.php:380
+#@ xmax-1.0.0
+msgid "vk"
+msgstr ""
+
+#: library/ini.php:385
+#@ xmax-1.0.0
+msgid "Weibo"
+msgstr ""
+
+#: library/ini.php:390
+#@ xmax-1.0.0
+msgid "Windows"
+msgstr ""
+
+#: library/ini.php:395
+#@ xmax-1.0.0
+msgid "Xing"
+msgstr ""
+
+#: library/ini.php:405
+#@ xmax-1.0.0
+msgid "RSS"
+msgstr ""
+
+#: library/ini.php:408
+#@ xmax-1.0.0
+msgid "Display the RSS feed button with the default RSS feed or enter a custom feed above. <br/>Enter <code>HIDE</code> if you want to hide it"
+msgstr ""
+
+#: library/ini.php:423
+#@ xmax-1.0.0
+msgid "247 x 169 (pixel)"
+msgstr ""
+
+#: library/ini.php:427
+#@ xmax-1.0.0
+msgid "Widget: Post tabs by group"
+msgstr ""
+
+#: library/ini.php:434
+#@ xmax-1.0.0
+msgid "284 x 164 (pixel)"
+msgstr ""
+
+#: library/ini.php:438
+#@ xmax-1.0.0
+msgid "Widget: Gallery (small)"
+msgstr ""
+
+#: library/ini.php:444
+#@ xmax-1.0.0
+msgid "719 x 400 (pixel)"
+msgstr ""
+
+#: library/ini.php:448
+#@ xmax-1.0.0
+msgid "Layout: Blog page 1"
+msgstr ""
+
+#: library/ini.php:454
+#@ xmax-1.0.0
+msgid "530 x 384 (pixel)"
+msgstr ""
+
+#: library/ini.php:458
+#@ xmax-1.0.0
+msgid "Widget: Posts video (hightlight)"
+msgstr ""
+
+#: library/ini.php:490
+#@ xmax-1.0.0
+msgid "General Setting"
+msgstr ""
+
+#: library/ini.php:495
+#@ xmax-1.0.0
+msgid "Blog Posts"
+msgstr ""
+
+#: library/ini.php:505
+#@ xmax-1.0.0
+msgid "Contact"
+msgstr ""
+
+#: library/ini.php:510
+#@ xmax-1.0.0
+msgid "Typography"
+msgstr ""
+
+#: library/ini.php:515
+#@ xmax-1.0.0
+msgid "Color Scheme"
+msgstr ""
+
+#: library/metaboxes/page.php:25
+#@ xmax-1.0.0
+msgid "Is use custom layout for this page"
+msgstr ""
+
+#: library/metaboxes/page.php:41
+#: library/metaboxes/post.php:45
+#@ xmax-1.0.0
+msgid "Layout & Sidebar Options"
+msgstr ""
+
+#: library/metaboxes/page.php:53
+#: library/metaboxes/post.php:94
+#: library/metaboxes/post.php:186
+#@ xmax-1.0.0
+msgid "Keywords"
+msgstr ""
+
+#: library/metaboxes/page.php:54
+#@ xmax-1.0.0
+msgid "Enter keyword(s) of current page, separated by comma."
+msgstr ""
+
+#: library/metaboxes/page.php:65
+#: library/metaboxes/post.php:106
+#: library/metaboxes/post.php:198
+#@ xmax-1.0.0
+msgid "Description"
+msgstr ""
+
+#: library/metaboxes/page.php:66
+#@ xmax-1.0.0
+msgid "Enter description of current page"
+msgstr ""
+
+#: library/metaboxes/page.php:75
+#: library/metaboxes/post.php:116
+#@ xmax-1.0.0
+msgid "SEO - Search engine optimization"
+msgstr ""
+
+#: library/metaboxes/post.php:29
+#: library/metaboxes/post.php:162
+#@ xmax-1.0.0
+msgid "Is use custom layout for this post"
+msgstr ""
+
+#: library/metaboxes/post.php:62
+#@ xmax-1.0.0
+msgid "Is use custom thumbnail for this post"
+msgstr ""
+
+#: library/metaboxes/post.php:81
+#@ xmax-1.0.0
+msgid "Custom Thumbnails"
+msgstr ""
+
+#: library/metaboxes/post.php:95
+#@ xmax-1.0.0
+msgid "Enter keyword(s) of current post, separated by comma."
+msgstr ""
+
+#: library/metaboxes/post.php:107
+#@ xmax-1.0.0
+msgid "Enter description of current post"
+msgstr ""
+
+#: library/metaboxes/post.php:123
+#@ xmax-1.0.0
+msgid "-- Inherit setting from Reading Settings --"
+msgstr ""
+
+#: library/metaboxes/post.php:124
+#@ xmax-1.0.0
+msgid "Display all posts on a page"
+msgstr ""
+
+#: library/metaboxes/post.php:136
+#@ xmax-1.0.0
+msgid "Posts per page"
+msgstr ""
+
+#: library/metaboxes/post.php:147
+#@ xmax-1.0.0
+msgid "Is display content formatted"
+msgstr ""
+
+#: library/metaboxes/post.php:150
+#@ xmax-1.0.0
+msgid "-- Inherit setting from Theme Options --"
+msgstr ""
+
+#: library/shortcodes/visual/icons.php:4
+#@ xmax-1.0.0
+msgid "Icons picker"
+msgstr ""
+
+#: library/shortcodes/visual/icons.php:21
+#@ xmax-1.0.0
+msgid "filter"
+msgstr ""
+
+#: library/widget.php:35
+#@ xmax-1.0.0
+msgid "Widget title (bonus)"
+msgstr ""
+
+#: library/widget.php:52
+#@ xmax-1.0.0
+msgid "All articles"
+msgstr ""
+
+#: library/widget.php:54
+#@ xmax-1.0.0
+msgid "Sub title"
+msgstr ""
+
+#: library/widget.php:63
+#@ xmax-1.0.0
+msgid "Sub title link"
+msgstr ""
+
+#: library/widgets/advertisement.php:7
+#@ xmax-1.0.0
+msgid "Kopa Advertisement"
+msgstr ""
+
+#: library/widgets/advertisement.php:8
+#@ xmax-1.0.0
+msgid "Display banner image"
+msgstr ""
+
+#: library/widgets/advertisement.php:34
+#@ xmax-1.0.0
+msgid "Upload Image"
+msgstr ""
+
+#: library/widgets/advertisement.php:47
+#@ xmax-1.0.0
+msgid "Select size of image"
+msgstr ""
+
+#: library/widgets/advertisement.php:48
+#@ xmax-1.0.0
+msgid "300 x 250"
+msgstr ""
+
+#: library/widgets/advertisement.php:49
+#@ xmax-1.0.0
+msgid "468 x 60"
+msgstr ""
+
+#: library/widgets/advertisement.php:69
+#@ xmax-1.0.0
+msgid "Open link in new tab"
+msgstr ""
+
+#: library/widgets/flickr.php:7
+#@ xmax-1.0.0
+msgid "Kopa Flickr"
+msgstr ""
+
+#: library/widgets/flickr.php:8
+#@ xmax-1.0.0
+msgid "Display list photo from flickr"
+msgstr ""
+
+#: library/widgets/flickr.php:33
+#@ xmax-1.0.0
+msgid "ID"
+msgstr ""
+
+#: library/widgets/flickr.php:34
+#, php-format
+#@ xmax-1.0.0
+msgid "Get your flickr ID. Click <a href=\"%s\" target=\"_blank\">here</a>"
+msgstr ""
+
+#: library/widgets/flickr.php:43
+#@ xmax-1.0.0
+msgid "Number of photos"
+msgstr ""
+
+#: library/widgets/posts-gallery-grid.php:7
+#@ xmax-1.0.0
+msgid "Kopa Gallery Grid"
+msgstr ""
+
+#: library/widgets/posts-gallery-grid.php:8
+#@ xmax-1.0.0
+msgid "Display gallery by layout grid (masonry)"
+msgstr ""
+
+#: library/widgets/posts-gallery-grid.php:30
+#@ xmax-1.0.0
+msgid "Layout"
+msgstr ""
+
+#: library/widgets/posts-gallery-grid.php:33
+#@ xmax-1.0.0
+msgid "2 cols"
+msgstr ""
+
+#: library/widgets/posts-gallery-grid.php:34
+#@ xmax-1.0.0
+msgid "3 cols"
+msgstr ""
+
+#: library/widgets/posts-gallery-grid.php:35
+#@ xmax-1.0.0
+msgid "4 cols"
+msgstr ""
+
+#: library/widgets/posts-gallery-grid.php:36
+#@ xmax-1.0.0
+msgid "6 cols"
+msgstr ""
+
+#: library/widgets/posts-gallery-list.php:7
+#@ xmax-1.0.0
+msgid "Kopa Gallery List"
+msgstr ""
+
+#: library/widgets/posts-gallery-list.php:8
+#@ xmax-1.0.0
+msgid "Display gallery by layout one column"
+msgstr ""
+
+#: library/widgets/posts-gallery-list.php:23
+#@ xmax-1.0.0
+msgid "Is hide category"
+msgstr ""
+
+#: library/widgets/posts-list-square-thumb.php:7
+#@ xmax-1.0.0
+msgid "Kopa Posts List Square Thumbnail"
+msgstr ""
+
+#: library/widgets/posts-list-square-thumb.php:8
+#@ xmax-1.0.0
+msgid "Display posts list with square thumbnail (align left)"
+msgstr ""
+
+#: library/widgets/posts-tabs-by-group_small_thumb.php:7
+#@ xmax-1.0.0
+msgid "Kopa Posts Tabs By Group Small Thumbnail"
+msgstr ""
+
+#: library/widgets/posts-tabs-by-group_small_thumb.php:8
+#@ xmax-1.0.0
+msgid "SMALL THUMB - Display posts list, filter by group: category, tag, format (with small thumbnail - float right)"
+msgstr ""
+
+#: library/widgets/posts-tabs-by-group_small_thumb.php:69
+#@ xmax-1.0.0
+msgid "Group by"
+msgstr ""
+
+#: library/widgets/posts-tabs-by-group_small_thumb.php:74
+#@ xmax-1.0.0
+msgid "Format"
+msgstr ""
+
+#: library/widgets/posts-video-grid.php:7
+#@ xmax-1.0.0
+msgid "Kopa Video Grid"
+msgstr ""
+
+#: library/widgets/posts-video-grid.php:8
+#@ xmax-1.0.0
+msgid "Display videos by layout grid (masonry)"
+msgstr ""
+
+#: library/widgets/posts-video-grid.php:40
+#@ xmax-1.0.0
+msgid "Is hightlight the first video"
+msgstr ""
+
+#: library/widgets/posts-video-playlist.php:7
+#@ xmax-1.0.0
+msgid "Kopa Video Playlist"
+msgstr ""
+
+#: library/widgets/posts-video-playlist.php:8
+#@ xmax-1.0.0
+msgid "Display video post format with flexslider"
+msgstr ""
+
+#: library/widgets/posts-video-playlist.php:132
+#@ xmax-1.0.0
+msgid "Now playing"
+msgstr ""
+
+#: pagination.php:19
+#@ xmax-1.0.0
+msgid "Previous"
+msgstr ""
+
+#: pagination.php:20
+#@ xmax-1.0.0
+msgid "Next"
+msgstr ""
+
